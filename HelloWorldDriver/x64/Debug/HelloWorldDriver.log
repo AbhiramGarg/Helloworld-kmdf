@@ -1,0 +1,27 @@
+﻿  Building 'HelloWorldDriver' with toolset 'WindowsKernelModeDriver10.0' and the 'Universal' target platform.
+  Stamping x64\Debug\HelloWorldDriver.inf
+  Stamping [Version] section with DriverVer=11/07/2025,22.53.45.943
+  Driver.c
+  HelloWorldDriver.vcxproj -> C:\Users\Admin\Desktop\lowlevel\softwareDriverdev\Helloworldkmdf\HelloWorldDriver\x64\Debug\HelloWorldDriver.sys
+  Done Adding Additional Store
+  Successfully signed: C:\Users\Admin\Desktop\lowlevel\softwareDriverdev\Helloworldkmdf\HelloWorldDriver\x64\Debug\HelloWorldDriver.sys
+  
+  Driver is 'Universal'.
+  ........................
+  Signability test complete.
+  
+  Errors:
+  None
+  
+  Warnings:
+  None
+  
+  Catalog generation complete.
+  C:\Users\Admin\Desktop\lowlevel\softwareDriverdev\Helloworldkmdf\HelloWorldDriver\x64\Debug\HelloWorldDriver\helloworlddriver.cat
+  Set catalog attribute.
+  WdkVersion: 10.0.26100.0
+  Set catalog attribute.
+  WdkAssemblyVersion: 10.0.26100.4202
+  Done Adding Additional Store
+  Successfully signed: C:\Users\Admin\Desktop\lowlevel\softwareDriverdev\Helloworldkmdf\HelloWorldDriver\x64\Debug\HelloWorldDriver\helloworlddriver.cat
+  
